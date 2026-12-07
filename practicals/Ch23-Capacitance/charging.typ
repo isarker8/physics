@@ -78,7 +78,7 @@
     $63 percent "of" 8V = 5.04V$ \
     reading off of the graph gives a $tau_"exp"$ of ~60 s \
     $ \
-    tau_"theory" &= (33 times 10^3)(2200 times 10^-6) \
+    tau_"theory" &= (33 times 10^3)(2200 times 10^(-6)) \
                  &= 72.6 $ \
   ]
 

@@ -19,7 +19,7 @@
   + Set up the apparatus as shown in the diagram
   + Set the switch to the A position and allow the capacitor to fully charge
   + Move the switch to the B position and start the stopwatch, taking readings of $V_c$ /V at $t = 0$ and at 5 s intervals until $V_c approx 0$
-  + Plot a graph of $ln(V_c)$ (y-axis) against $t$ /s (x-axis), a linear relationship should be observed
+  + Plot a graph of $ln(V_c "/V")$ (y-axis) against $t$ /s (x-axis), a linear relationship should be observed
   + Deduce the time constant $tau_"exp"$ from the gradient of the graph, where $"gradient" = -1/tau$
   + Calculate a percentage difference between $tau_"exp"$ and $tau_"theory" = "RC"$
 
