@@ -59,21 +59,37 @@
               V: 2,
               t: 0,
             ),
-          ),
+          )
           #image("charging.png", width: 120%)
           Graph of $V_c$ against $t$
         ]
       )
     )
   ]
-
+  
+  #pagebreak()
   
   == Analysis
   #align(center)[
-    $ V_c = V_0 e^-frac(t, "RC")$
+    $
+    V_c &= V_0(1-e^-frac(t, "RC")) \
+    V_0 &= 8V \
+    $
+    $63 percent "of" 8V = 5.04V$ \
+    reading off of the graph gives a $tau_"exp"$ of ~60 s \
+    $ \
+    tau_"theory" &= (33 times 10^3)(2200 times 10^-6) \
+                 &= 72.6 $ \
   ]
 
   == Uncertainties
-  The stated resistors resistance is $33"k"Omega plus.minus 5 percent$
+  The stated resistors resistance is $33"k"Omega plus.minus 5 percent$. Also, measurements were taken without a data logger which introduced delays to the recorded time and the measured $V_c$.
+
   == Evaluation
+  calculating a percentage difference:
+  $
+  Delta percent &= abs(60-72.6)/72.6 times 100 \
+                &= 17 percent gt 5% \
+                therefore &"result isnt accurate" \
+                $ \
 ]

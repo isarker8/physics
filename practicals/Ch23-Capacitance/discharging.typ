@@ -75,12 +75,19 @@
     $
       V_c &= V_0 e^-frac(t, "RC") \
       ln(V_c) &= -1/("RC")t + ln(V_0) \
-      m &= -1/("RC") = -1/tau \
-      tau_"exp" &= -1/m
+      m &= -1/("RC") \
+      tau_"exp" &= -1/m \
+      &= 1/0.0101 = 99 \
     $
   ]
 
   == Uncertainties
-  The stated resistors resistance is $33"k"Omega plus.minus 5 percent$
+  The stated resistors resistance is $33"k"Omega plus.minus 5 percent$, and again using a data logger would make results more accurate than relying on reaction times to record the instantaneous time with the corresponding $V_c$.
   == Evaluation
+  calculating a percentage differece:
+  $
+  Delta percent &= abs(72.6-99)/72.6 times 100 \
+                &= 36 percent gt 5% \
+  therefore &"results are not accurate" \
+  $
 ]
