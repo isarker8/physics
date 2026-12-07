@@ -19,7 +19,7 @@
 They are the same for both Charging and Discharging
   - *Independent:* Time, $t$ /s measured in 5 s intervals
   - *Dependent:* Voltage across the capacitor, $V_c$ /V
-  - *Control:* Load resistor $R$ /$Omega$, Capacitance $C$ /F, Supply voltage $V_0$ /V
+  - *Control:* Load resistor $R$ /k$Omega$, Capacitance $C$ /F, Supply voltage $V_0$ /V
 
 #charging
 #pagebreak()
