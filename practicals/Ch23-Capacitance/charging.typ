@@ -23,8 +23,8 @@
   + Deduce the time constant $tau_"exp"$ from the graph when $V_c$ is $63 percent$ of $V_0$
   + Calculate a percentage difference of $tau_"exp"$ with the $tau_"theory" = "RC"$
 
- #pagebreak()
-  
+  #pagebreak()
+
   == Risk Assessment
   
   #table(

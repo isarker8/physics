@@ -10,6 +10,11 @@
 
   == Equipment
   - EQUIPMENT
+
+  == Variables
+  - *Independent:*
+  - *Dependent:*
+  - *Control:*
   
   == Method
   + METHOD

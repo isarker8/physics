@@ -25,7 +25,7 @@
   REFERENCES
   ]
 #text(
-  "Accessed: 02/12/2026 @ 11:12",
+  "Accessed: DD/MM/YYYY @ HH:MM",
   style: "italic",
   weight: "extralight"
 )
